@@ -12,3 +12,6 @@ deze is gemaakt voor IT-learn maar is ook bruikbaar voor andere websites of appl
 - Markdown ondersteuning voor rijke tekst
 - Makkelijk te parsen in python, javascript en typescript
 
+## Bestandsstructuur
+
+We gebruiken json als bestandsformaat.
