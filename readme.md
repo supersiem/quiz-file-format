@@ -12,3 +12,6 @@ deze is gemaakt voor IT-learn maar is ook bruikbaar voor andere websites of appl
 - Markdown ondersteuning voor rijke tekst
 - Makkelijk te parsen in python, javascript en typescript
 
+## Bestandsstructuur
+
+We gebruiken xml als bestandsstructuur. Een quiz bestand begint met een `<quiz>` tag en eindigt met een `</quiz>` tag. Binnen de quiz tag kunnen meerdere `<question>` tags staan, elk vertegenwoordigt een vraag.

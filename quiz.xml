@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+    <question type="MC">
+        <title>Wat is de hoofdstad van frankrijk</title>
+        <description>
+            kies het juiste antwoord uit de volgende opties:
+        </description>
+        <options>
+            <option correct="false">berlijn</option>
+            <option correct="true">parijs</option>
+            <option correct="false">madrid</option>
+            <option correct="false">rome</option>
+        </options>
+    </question>
+    <question type="TEST">
+        <title>Wat is de hoofdstad van frankrijk</title>
+        <description>Hint: Er wonen fransen (echt waar)</description>
+        <answer>parijs</answer>
+    </question>
+</quiz>
