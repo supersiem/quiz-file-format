@@ -1,0 +1,14 @@
+quiz:
+  - question: "What is the capital of France?"
+    type: "MC"
+    discription: "Choose the correct answer from the options below."
+    options:
+      - "Berlin"
+      - "Madrid"
+      - "Paris"
+      - "Rome"
+    answer: "Paris"
+  - question: "Which planet is known as the Red Planet?"
+    type: "TEST"
+    discription: "Provide the name of the planet."
+    answer: "Mars"
